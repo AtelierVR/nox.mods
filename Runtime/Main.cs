@@ -23,7 +23,7 @@ namespace Nox.Mods.Runtime {
 			=> Instance == null
 				? null
 				: Instance.CoreAPI.ModAPI
-					.GetMod("network")
+					.GetMod("assets")
 					?.GetInstance<IAssetsAPI>();
 
 		static internal ISearchAPI SearchAPI

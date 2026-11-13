@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace Nox.Mods.Runtime.Search {
 	public class SearchData : IResultData {
-		public Mod Reference;
+		public ModAsset Reference;
 
 		public int Id
 			=> Reference.Identifier.GetHashCode();

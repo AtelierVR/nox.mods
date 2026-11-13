@@ -24,7 +24,7 @@ namespace Nox.Mods.Runtime.Search {
 			if (assets == null)
 				return new SearchResult { Error = "The asset pipeline is not available." };
 
-			var response = await assets.Search<AssetSearchResponse<Mod>>(
+			var response = await assets.Search<AssetSearchResponse<ModAsset>>(
 				Server,
 				ModsEndpoint.Endpoint,
 				new AssetSearchRequest {

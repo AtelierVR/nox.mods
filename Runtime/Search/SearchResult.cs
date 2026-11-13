@@ -8,7 +8,7 @@ namespace Nox.Mods.Runtime.Search {
 	public class SearchResult : IResult {
 		public string Error { get; internal set; }
 
-		public AssetSearchResponse<Mod> Response;
+		public AssetSearchResponse<ModAsset> Response;
 
 		public bool IsError
 			=> !string.IsNullOrEmpty(Error);
