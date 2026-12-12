@@ -35,3 +35,8 @@ _*
 mono_crash.*
 .env
 .env*
+
+# Generated when the package is opened as a Unity project
+Library/
+Library.meta
+*.gen.csproj
