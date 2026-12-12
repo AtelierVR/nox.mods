@@ -8,8 +8,7 @@
     "Nox.Network",
     "Nox.CCK.Network",
     "Nox.Search",
-    "Nox.CCK.Search"
-  ],
+    "Nox.CCK.Search"],
   "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,

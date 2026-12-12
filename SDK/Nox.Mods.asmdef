@@ -2,8 +2,7 @@
     "name": "Nox.Mods",
     "rootNamespace": "",
     "references": [
-        "Nox.Network"
-    ],
+        "Nox.Network"],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
